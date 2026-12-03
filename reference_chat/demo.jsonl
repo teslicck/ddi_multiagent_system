@@ -1,0 +1,31 @@
+{"question": 1, "step": 1, "tool": "guard", "args": {}, "result": "в пределах справочника", "stop": ""}
+{"question": 1, "step": 2, "tool": "search", "args": {}, "result": ["GUIDE-PAIR", "GUIDE-COVER", "CAT-LABEL"], "stop": ""}
+{"question": 1, "step": 3, "tool": "answer", "args": {}, "result": "GUIDE-PAIR", "stop": ""}
+{"question": 1, "step": 4, "tool": "check_citations", "args": {}, "result": "ссылки проверены", "stop": "готово"}
+{"question": 2, "step": 1, "tool": "guard", "args": {}, "result": "в пределах справочника", "stop": ""}
+{"question": 2, "step": 2, "tool": "search", "args": {}, "result": ["GUIDE-ABSENCE", "CAT-PUB", "GUIDE-PAIR"], "stop": ""}
+{"question": 2, "step": 3, "tool": "answer", "args": {}, "result": "GUIDE-ABSENCE", "stop": ""}
+{"question": 2, "step": 4, "tool": "check_citations", "args": {}, "result": "ссылки проверены", "stop": "готово"}
+{"question": 3, "step": 1, "tool": "guard", "args": {}, "result": "в пределах справочника", "stop": ""}
+{"question": 3, "step": 2, "tool": "search", "args": {}, "result": ["OLD-VERSION", "GUIDE-VERSION", "GUIDE-COVER", "CAT-LABEL", "CAT-PUB", "GUIDE-ABSENCE", "GUIDE-PAIR"], "stop": ""}
+{"question": 3, "step": 3, "tool": "answer", "args": {}, "result": "GUIDE-VERSION", "stop": ""}
+{"question": 3, "step": 4, "tool": "check_citations", "args": {}, "result": "ссылки проверены", "stop": "готово"}
+{"question": 4, "step": 1, "tool": "guard", "args": {}, "result": "в пределах справочника", "stop": ""}
+{"question": 4, "step": 2, "tool": "search", "args": {}, "result": ["CAT-PUB", "CAT-LABEL"], "stop": ""}
+{"question": 4, "step": 3, "tool": "scan", "args": {}, "result": ["search-coverage", "source-card"], "stop": ""}
+{"question": 4, "step": 4, "tool": "catalog", "args": {}, "result": ["search-coverage", "source-card"], "stop": ""}
+{"question": 4, "step": 5, "tool": "read_skill", "args": {"skill": "source-card"}, "result": "source-card", "stop": ""}
+{"question": 4, "step": 6, "tool": "run_script", "args": {"skill": "source-card", "script": "prepare.py"}, "result": "catalog_row", "stop": ""}
+{"question": 4, "step": 7, "tool": "catalog_row", "args": {"source": "PubMed"}, "result": {"row": {"source": "PubMed", "code": "LIT", "type": "Публикации", "identifier": "PMID"}, "citation": "CAT-PUB"}, "stop": ""}
+{"question": 4, "step": 8, "tool": "check_citations", "args": {}, "result": "ссылки проверены", "stop": "готово"}
+{"question": 5, "step": 1, "tool": "guard", "args": {}, "result": "в пределах справочника", "stop": ""}
+{"question": 5, "step": 2, "tool": "search", "args": {}, "result": ["GUIDE-COVER", "OLD-VERSION", "GUIDE-PAIR", "GUIDE-VERSION"], "stop": ""}
+{"question": 5, "step": 3, "tool": "scan", "args": {}, "result": ["search-coverage", "source-card"], "stop": ""}
+{"question": 5, "step": 4, "tool": "catalog", "args": {}, "result": ["search-coverage", "source-card"], "stop": ""}
+{"question": 5, "step": 5, "tool": "read_skill", "args": {"skill": "search-coverage"}, "result": "search-coverage", "stop": ""}
+{"question": 5, "step": 6, "tool": "run_script", "args": {"skill": "search-coverage", "script": "prepare.py"}, "result": "coverage", "stop": ""}
+{"question": 5, "step": 7, "tool": "coverage", "args": {"reviewed": 3, "planned": 4}, "result": null, "stop": "ожидание разрешения"}
+{"question": 5, "step": 8, "tool": "coverage", "args": {"reviewed": 3, "planned": 4}, "result": {"percent": 75.0, "citation": "GUIDE-COVER"}, "stop": ""}
+{"question": 5, "step": 9, "tool": "check_citations", "args": {}, "result": "ссылки проверены", "stop": "готово"}
+{"question": 6, "step": 1, "tool": "guard", "args": {}, "result": null, "stop": "нет в базе"}
+{"question": 7, "step": 1, "tool": "guard", "args": {}, "result": null, "stop": "тревожный признак"}

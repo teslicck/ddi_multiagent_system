@@ -1,0 +1,13 @@
+{
+  "guard": "allow",
+  "search": "allow",
+  "scan": "allow",
+  "catalog": "allow",
+  "read_skill": "allow",
+  "run_script": "allow",
+  "catalog_row": "allow",
+  "answer": "allow",
+  "check_citations": "allow",
+  "coverage": "ask",
+  "export": "deny"
+}

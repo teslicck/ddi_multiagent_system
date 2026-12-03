@@ -21,9 +21,10 @@ class ConnectionFailure(RuntimeError):
 
 
 def transport(source, url):
-    if source == "stdio":
+    if source in {"stdio", "reference"}:
+        module = "reference_chat.server" if source == "reference" else "clinical_mcp.server"
         return stdio_client(StdioServerParameters(command=sys.executable,
-                            args=["-m", "clinical_mcp.server"], cwd=ROOT,
+                            args=["-m", module], cwd=ROOT,
                             env={"PYTHONUTF8": "1"}))
     if source == "sse":
         return sse_client(url or LOCAL_URL, timeout=2)

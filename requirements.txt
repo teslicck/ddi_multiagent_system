@@ -1,5 +1,8 @@
 streamlit>=1.40
 mcp==2.3.0
+numpy>=1.26
+sqlite-vec==0.1.9
+jsonschema>=4.20
 requests>=2.32
 pydantic>=2.7
 tenacity>=8.2          # retries with backoff for external APIs
